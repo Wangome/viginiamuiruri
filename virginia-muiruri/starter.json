@@ -1,0 +1,94 @@
+{
+  "bio": {
+    "tagline": "A Life of Faith, Resilience and Love",
+    "quote": "Her music transcends boundaries, touching hearts across cultures, generations, and walks of life.",
+    "para1": "Virginia Muiruri is a gospel artist and author whose life is a living testimony to the power of resilience and faith. Born in Kenya's Central region during British colonial rule, she faced immense childhood hardships — yet through it all, her faith never wavered.",
+    "para2": "A Certified Nursing Assistant (CNA) and Home Health Aide (HHA), Virginia has lived and worked in both the United Kingdom and the United States of America, bringing comfort and care wherever she has gone.",
+    "para3": "As a seasoned gospel artist, her original compositions are crafted from personal devotion and a lifetime of lived experience — an invitation for listeners to walk closer with God."
+  },
+  "book": {
+    "title": "Soaring Above The Clouds",
+    "subtitle": "A Story of Love, Hope and Confidence",
+    "description": "Born and raised in Kenya's Central region during British Colonial rule, Virginia Muiruri lived through one of the most turbulent chapters of her country's history. This is her story: of hardship overcome, of faith that held steady, and of a life that soared far beyond every obstacle.",
+    "link_kenya": "https://nuriakenya.com/product/soaring-above-the-clouds-a-story-of-love-hope-and-confidence/",
+    "link_amazon": "https://www.amazon.com/dp/B0HTSX77TY"
+  },
+  "songs": [
+    {
+      "num": 1,
+      "title": "Eterera",
+      "youtube_id": "SQEbmnoDxtY"
+    },
+    {
+      "num": 2,
+      "title": "Muthenya Wa Uhonokio",
+      "youtube_id": "67XjhAvnreQ"
+    },
+    {
+      "num": 3,
+      "title": "Mutumia Uyu",
+      "youtube_id": "R37pt_jaDHI"
+    },
+    {
+      "num": 4,
+      "title": "Governor Sonko",
+      "youtube_id": "eiDmC7SfTE4"
+    },
+    {
+      "num": 5,
+      "title": "Acio Maturaga",
+      "youtube_id": "cwsr2wJ04H8"
+    },
+    {
+      "num": 6,
+      "title": "Njikira Guokoini Gwaku",
+      "youtube_id": "kogGC0GlBh0"
+    },
+    {
+      "num": 7,
+      "title": "Mugunda wa Ngai",
+      "youtube_id": "6mFZQZiNiWU"
+    },
+    {
+      "num": 8,
+      "title": "Jesu Arugamite Muromoini",
+      "youtube_id": "f3RkGP7jbMU"
+    },
+    {
+      "num": 9,
+      "title": "Wee Urathimaga Cionje",
+      "youtube_id": "_kn3kh1wdCk"
+    },
+    {
+      "num": 10,
+      "title": "Acio Maturaga Makenete",
+      "youtube_id": "cwsr2wJ04H8"
+    },
+    {
+      "num": 11,
+      "title": "Mwanake Wa Ngai",
+      "youtube_id": "HxfJLyadH-Y"
+    },
+    {
+      "num": 12,
+      "title": "Nitukuihithite",
+      "youtube_id": "wv1hWeJIvmQ"
+    }
+  ],
+  "ministry": {
+    "message": "Virginia Muiruri's calling goes beyond music and books — it is a ministry rooted in faith, compassion, and the unshakeable belief that God restores, redeems, and renews.",
+    "verse": "But those who hope in the LORD will renew their strength. They will soar on wings like eagles; they will run and not grow weary, they will walk and not be faint.",
+    "verse_ref": "Isaiah 40:31 (NIV)"
+  },
+  "contact": {
+    "phone": "+254 795 501 612",
+    "email": "virginiamuiruri135@gmail.com",
+    "location": "Nairobi, Kenya",
+    "enquiry_email": "info@virginiamuiruri.com"
+  },
+  "social": {
+    "youtube": "https://www.youtube.com/@virginiamuiruri5978",
+    "facebook": "https://www.facebook.com/virginia.muiruri.7",
+    "tiktok": "https://www.tiktok.com/@virginia.muiruri2"
+  }
+}
