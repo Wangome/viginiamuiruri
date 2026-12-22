@@ -1,0 +1,42 @@
+name: Theme checks
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  syntax:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: PHP 8.2 syntax
+        run: |
+          docker run --rm --network none \
+            -v "$PWD:/source:ro" -w /source php:8.2-cli \
+            sh -ec 'find virginia-muiruri -type f -name "*.php" -print0 | xargs -0 -n1 php -l'
+      - name: JavaScript and starter data
+        run: |
+          node --check virginia-muiruri/assets/home.js
+          python3 -m json.tool virginia-muiruri/starter.json >/dev/null
+      - name: CSS syntax
+        run: |
+          npm install --no-save --ignore-scripts --prefix "$RUNNER_TEMP/vm-css" css-tree@3.1.0
+          NODE_PATH="$RUNNER_TEMP/vm-css/node_modules" node - <<'JS'
+          const fs = require('node:fs');
+          const cssTree = require('css-tree');
+          for (const file of ['style.css', 'assets/home.css', 'assets/book.css']) {
+            cssTree.parse(fs.readFileSync('virginia-muiruri/' + file, 'utf8'), {
+              filename: file,
+              onParseError(error) { throw error; },
+            });
+            console.log('Parsed ' + file);
+          }
+          JS
+      - name: Release archive integrity
+        run: python3 -m zipfile -t virginia-muiruri-production-20261222.zip
