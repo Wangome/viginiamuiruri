@@ -2,7 +2,7 @@
 
 ## Scope and conclusion
 
-Source baseline `4de1f5f37bc8c8c7289f76e6a34854de01c907c7` and the December 22, 2026 theme release, v1.0.8. Reviewed the public GitHub repository, its production theme ZIP and the accessible history on `main` and `book/soaring-above-the-clouds`. HostAfrica operation is owner-reported. The review did not require changes to production.
+Source baseline `4de1f5f37bc8c8c7289f76e6a34854de01c907c7` and the December 22, 2026 theme release, v1.0.8. Reviewed the public GitHub repository, its production theme ZIP and the accessible history on `main` and `book/soaring-above-the-clouds`. HostAfrica operation is owner-reported. The review did not require changes to production. [GitHub Actions run 1](https://github.com/Wangome/viginiamuiruri/actions/runs/51004559887) passed all validation steps on the unchanged production theme source.
 
 **Source and release archive are ready for maintenance review.** The release ZIP matches the checked-in theme. Runtime and hosting checks remain a prerequisite for a future production release.
 
@@ -14,9 +14,9 @@ Source baseline `4de1f5f37bc8c8c7289f76e6a34854de01c907c7` and the December 22, 
 | Production archive | Tested | Decoded GitHub blob `7cbf64a5004752033fd9492c3d8803c95486f575` (632,887 bytes). All 19 entries extracted with CRC and size checks and matched their source contents. Checked archive paths for traversal and entries for encryption. |
 | Credential and data review | Completed in scope | Inspected 41 text instances including historical revisions and ZIP copies. Pattern checks for credential literals, private keys, common tokens, password hashes and database configuration identified no matches. Archive paths contained no WordPress config, database dump, or server backup. Common EXIF, XMP, IPTC and GPS markers were not found in the checked image blobs. |
 | History | Completed for the two visible branches | Four commits on `main` and four unique commits on the book branch were located and their affected paths or snapshots reviewed. Deleted or otherwise unadvertised refs, forks and local clones were outside the evidence. |
-| JavaScript | Tested | The homepage script parsed in V8. Click and mail delivery behavior need runtime verification. |
-| CSS | Partially tested | All three stylesheets passed comment, string and balanced-delimiter checks. Full parser and visual checks are separate. |
-| PHP | Partially reviewed | Reviewed the theme entry points, administrator setup, page editing, and public contact code. The local executor failed to start. PHP syntax checking is wired into the PR workflow and requires a completed run. |
+| JavaScript | Tested | The homepage script passed Node.js syntax checking. A V8 mock verified the Contact Us link updates the hash and calls focus and scroll, while modified and book-link clicks retain default behavior. Browser and mail behavior need runtime verification. |
+| CSS | Tested | All three stylesheets passed CSSTree parsing and balanced-delimiter checks. Visual checks remain outstanding. |
+| PHP | Tested for syntax | All eight PHP files passed lint in a PHP 8.2 container on GitHub Actions. Also reviewed entry points, administrator setup, page editing and contact code. End-to-end WordPress execution remains outstanding. |
 | HostAfrica and live WordPress | Outstanding | Actual installed theme version, mail routing and authentication, backup/restore access, WordPress/plugin/PHP inventory and runtime behavior require authorized hosting or staging access. |
 
 ## Security observations
@@ -38,6 +38,6 @@ Source baseline `4de1f5f37bc8c8c7289f76e6a34854de01c907c7` and the December 22, 
 
 ## Outstanding before the next production release
 
-1. Confirm PHP lint and the full CSS parser checks have run successfully for the proposed release commit. Review the staged homepage, book page, mobile navigation, retailer links, Editor permissions, contact mail delivery and replies.
+1. Repeat the required checks against the next release commit. Review the staged homepage, book page, mobile navigation, retailer links, Editor permissions, contact mail delivery and replies.
 2. Verify the active production theme version and hosting configuration when authorized. Confirm backups cover files and database and verify a restore on isolated staging.
 3. Ask the owner to decide whether to retire legacy static files and PR #1, enable repository rules, and tag the production baseline. Existing backups are retained.
