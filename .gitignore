@@ -1,0 +1,19 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+wp-config.php
+*.pem
+*.key
+
+# Database exports, logs and local dependencies
+*.sql
+*.sql.gz
+*.log
+node_modules/
+.DS_Store
+
+# Local release bundles and backups. Existing tracked archives are retained.
+/*.zip
+/backups/
+/dist/
